@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Disallow: /assets/documents/
+Disallow: /source-content/
+Disallow: /source-html/
+Disallow: /source-data/
+Disallow: /screenshots/
+
+Sitemap: https://www.chompersdental.com/sitemap.xml
